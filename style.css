@@ -1,0 +1,97 @@
+body {
+  font-family: Arial, sans-serif;
+}
+
+.parallax {
+  background-image: url(pic.avif); /* make sure name matches */
+
+  height: 400px;
+
+  background-attachment: fixed;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  color: rgb(178, 33, 33);
+  font-size: 40px;
+  font-weight: bold;
+}
+
+body {
+    font-family: Arial, sans-serif;
+}
+
+.nav-link.active {
+    font-weight: bold;
+    border-bottom: 2px solid yellow;
+}
+
+/* 🌍 GLOBAL COLORS (CHANGE HERE ONLY) */
+:root {
+  --primary-color: #073b13;   /* Buttons */
+  --secondary-color: #1e6d41; /* Navbar */
+  --background-color: #edc25e; /* Page background */
+  --card-color: #107931;      /* Card background */
+  --text-color: #212529;
+}
+
+/* 🌐 BODY */
+body {
+  background-color: var(--background-color);
+  color: var(--text-color);
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* 🔝 NAVBAR */
+.navbar {
+  background-color: var(--secondary-color) !important;
+}
+
+.navbar .nav-link {
+  color: #ccc !important;
+}
+
+.navbar .nav-link.active,
+.navbar .nav-link:hover {
+  color: rgb(255, 255, 255) !important;
+}
+
+/* 📦 CARD (LOGIN BOX) */
+.card {
+  background-color: var(--card-color);
+  border-radius: 12px;
+  border: none;
+}
+
+/* 🔘 BUTTON */
+.btn-primary {
+  background-color: var(--primary-color);
+  border: none;
+  border-radius: 8px;
+  padding: 10px;
+  font-weight: 500;
+}
+
+.btn-primary:hover {
+  opacity: 0.9;
+}
+
+/* 🧾 INPUT FIELDS */
+.form-control {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.form-control:focus {
+  border-color: var(--primary-color);
+  box-shadow: 0 0 5px rgba(13, 110, 253, 0.3);
+}
+
+/* ✨ SHADOW + SPACING */
+.shadow {
+  box-shadow: 0 10px 25px rgba(0,0,0,0.1) !important;
+}
